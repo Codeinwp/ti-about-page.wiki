@@ -30,7 +30,7 @@ If a chunk of code looking similar with the above one is already in the theme fo
 
 ## 2. Translate strings used in About page with the theme textdomain.
 
-Add in the **aliases.yaml** file of the theme, under the deploy task, the following line:
+Check the **aliases.yaml** file of the theme for the deploy task. If a deploy task is defined in this file, then add the following line:
 `addtextdomain:composerDeps`
 The file should look like this:
 ```
